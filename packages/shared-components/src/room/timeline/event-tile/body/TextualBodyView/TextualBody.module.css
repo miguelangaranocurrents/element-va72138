@@ -41,6 +41,12 @@
     display: flex;
 }
 
+/* Allow the body (flex item) to shrink below the width of wide content such as
+   code blocks, so that the text wraps and the marker stays in view. */
+.annotated > :not(.annotation) {
+    min-width: 0;
+}
+
 .annotatedInline {
     display: inline-flex;
 }
